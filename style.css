@@ -544,3 +544,7 @@ body {
 
 
 
+
+/* Fix DAMIXART spacing */
+.logo, .brand, header a:first-child { gap: 0 !important; letter-spacing: 0.02em; }
+.logo span, .brand span, header a:first-child span { margin-left: 0 !important; padding-left: 0 !important; }
